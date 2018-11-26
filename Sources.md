@@ -7,3 +7,6 @@ SIFT filtering
 
 Tensorflow
 * https://www.tensorflow.org/api_docs/python/tf
+
+Dataset preparation
+* http://www.machinelearninguru.com/deep_learning/tensorflow/basics/tfrecord/tfrecord.html
