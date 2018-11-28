@@ -4,6 +4,7 @@ SIFT filtering
 * https://www.cs.ubc.ca/~lowe/papers/ijcv04.pdf
 * https://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_feature2d/py_sift_intro/py_sift_intro.html
 * https://stackoverflow.com/questions/40694713/is-sift-algorithm-invariant-in-color
+* https://www.researchgate.net/publication/215577705_Object_class_recognition_using_combination_of_color_SIFT_descriptors
 
 Tensorflow
 * https://www.tensorflow.org/api_docs/python/tf
