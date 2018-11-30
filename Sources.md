@@ -11,3 +11,6 @@ Tensorflow
 
 Dataset preparation
 * http://www.machinelearninguru.com/deep_learning/tensorflow/basics/tfrecord/tfrecord.html
+
+Neural networks in general:
+* https://www.youtube.com/playlist?list=PLZbbT5o_s2xq7LwI2y8_QtvuXZedL6tQU <- great!!!
